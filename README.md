@@ -35,6 +35,7 @@ RU-26-00571/
 ├── Unit-3/
 │   ├── index.html
 │   ├── style.css
+│   ├── script.js
 │   ├── student.jpg
 │   └── Unit-3_Output_Screenshot.png
 ├── Unit-4/
@@ -44,6 +45,8 @@ RU-26-00571/
 │   └── Unit-4_Output_Screenshot.png
 └── Unit-5/
     ├── index.html
+    ├── script.js
+    ├── student.json
     ├── css/
     │   └── style.css
     ├── images/
@@ -60,9 +63,9 @@ RU-26-00571/
 | --- | --- | --- |
 | Unit 1 | Basic Personal Profile Webpage (HTML Fundamentals) | `Unit-1/index.html` |
 | Unit 2 | Online Event Registration Page – RUVERSE (HTML5) | `Unit-2/index.html`, `Unit-2/style.css` |
-| Unit 3 | Responsive Student Information Card (CSS) | `Unit-3/index.html`, `Unit-3/style.css`, `Unit-3/student.jpg` |
+| Unit 3 | Responsive Student Information Card (CSS) | `Unit-3/index.html`, `Unit-3/style.css`, `Unit-3/script.js`, `Unit-3/student.jpg` |
 | Unit 4 | Interactive Simple Calculator (JavaScript Fundamentals) | `Unit-4/index.html`, `Unit-4/style.css`, `Unit-4/script.js` |
-| Unit 5 | Personal Portfolio Website (HTML & CSS) | `Unit-5/index.html`, `Unit-5/css/style.css`, `Unit-5/images/student.jpg` |
+| Unit 5 | Personal Portfolio Website (HTML & CSS) | `Unit-5/index.html`, `Unit-5/script.js`, `Unit-5/student.json`, `Unit-5/css/style.css`, `Unit-5/images/student.jpg` |
 
 ---
 
